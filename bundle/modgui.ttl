@@ -1,0 +1,26 @@
+@prefix modgui: <http://moddevices.com/ns/modgui#> .
+@prefix lv2:    <http://lv2plug.in/ns/lv2core#> .
+
+<http://guitarix.sourceforge.net/plugins/gx_aclipper_#_aclipper_>
+    modgui:gui [
+        modgui:resourcesDirectory <modgui> ;
+        modgui:iconTemplate <modgui/icon-gxrat.html> ;
+        modgui:stylesheet <modgui/stylesheet-gxrat.css> ;
+        modgui:screenshot <modgui/screenshot-gxrat.png> ;
+        modgui:thumbnail <modgui/thumbnail-gxrat.png> ;
+        modgui:brand "Guitarix" ;
+        modgui:label "GxRat" ;
+        modgui:port [
+            lv2:index 0 ;
+            lv2:symbol "DRIVE" ;
+            lv2:name "DISTORTION" ;
+        ] , [
+            lv2:index 1 ;
+            lv2:symbol "TONE" ;
+            lv2:name "FILTER" ;
+        ] , [
+            lv2:index 2 ;
+            lv2:symbol "LEVEL" ;
+            lv2:name "VOLUME" ;
+        ] ;
+    ] .

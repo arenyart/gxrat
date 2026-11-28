@@ -1,0 +1,120 @@
+/* ==========================================================================
+   GxRat (gx_aclipper.lv2) — Classic ProCo RAT 2 MODEP / MODGUI
+   ========================================================================== */
+
+/* CONTAINER */
+.gx-rat{{{cns}}} {
+    background-image: url(/resources/pedal-gxrat.png{{{ns}}});
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: 292px 356px;
+    border-radius: 7px;
+    font-family: "DejaVu Sans", "Liberation Sans", Helvetica, Arial, sans-serif;
+    height: 356px;
+    position: relative;
+    width: 292px;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* CONTROL GROUP (3 KNOBS: DISTORTION / FILTER / VOLUME) */
+.gx-rat{{{cns}}} .mod-control-group {
+    height: 122px;
+    left: 17px;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 24px;
+    width: 258px;
+    z-index: 25;
+}
+
+.gx-rat{{{cns}}} .mod-control-group .mod-knob {
+    float: left;
+    height: 122px;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    text-align: center;
+    width: 86px;
+}
+
+.gx-rat{{{cns}}} .mod-control-group .mod-knob > span.mod-knob-title {
+    color: #f3f4f6;
+    display: block;
+    font-size: 10.5px;
+    font-weight: 800;
+    height: 32px;
+    letter-spacing: 0.15px;
+    line-height: 32px;
+    margin: 0;
+    overflow: hidden;
+    text-align: center;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.gx-rat{{{cns}}} .mod-control-group .mod-knob .mod-knob-image {
+    background-image: url(/resources/knob-rat.png{{{ns}}});
+    background-position: 0px 0px;
+    background-repeat: no-repeat;
+    background-size: auto 66px;
+    cursor: pointer;
+    height: 66px;
+    margin: 19px auto 0;
+    width: 66px;
+}
+
+/* BYPASS STATUS LED — INSIDE THE TRIANGLE OF THE 'A' IN RAT */
+.gx-rat{{{cns}}} .mod-light {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: 44px 44px;
+    height: 44px;
+    left: 124px;
+    pointer-events: none;
+    position: absolute;
+    top: 165px;
+    width: 44px;
+    z-index: 25;
+}
+
+.gx-rat{{{cns}}} .mod-light.on {
+    background-image: url(/resources/led-on.png{{{ns}}});
+}
+
+.gx-rat{{{cns}}} .mod-light.off {
+    background-image: url(/resources/led-off.png{{{ns}}});
+}
+
+/* 3PDT CHROME FOOTSWITCH */
+.gx-rat{{{cns}}} .mod-footswitch {
+    background-image: url(/resources/footswitch.png{{{ns}}});
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: 68px 136px;
+    cursor: pointer;
+    height: 68px;
+    left: 112px;
+    position: absolute !important;
+    top: 242px;
+    width: 68px;
+    z-index: 25;
+}
+
+.gx-rat{{{cns}}} .mod-footswitch.on {
+    background-position: center top !important;
+}
+
+.gx-rat{{{cns}}} .mod-footswitch.off {
+    background-position: center bottom !important;
+}
+
+/* INPUT / OUTPUT JACK ALIGNMENT */
+.gx-rat{{{cns}}} .mod-pedal-input {
+    top: 140px;
+}
+
+.gx-rat{{{cns}}} .mod-pedal-output {
+    top: 140px;
+}
